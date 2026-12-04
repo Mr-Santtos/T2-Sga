@@ -1,0 +1,5 @@
+# Copie este arquivo para config.properties (mesma pasta) e ajuste usuário e senha.
+# O config.properties real está no .gitignore: NÃO suba sua senha para o GitHub.
+db.url=jdbc:mysql://localhost:3306/sga?useSSL=false&allowPublicKeyRetrieval=true&characterEncoding=UTF-8
+db.user=root
+db.password=coloque_sua_senha_aqui
